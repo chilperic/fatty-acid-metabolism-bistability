@@ -1,14 +1,12 @@
-# Fatty acid metabolism bi-stability model
+# Fatty acid metabolism in the liver: a four-pool model
 
-<img src="docs/art/opening.png" width="100%" alt="A switch in liver fat. Two cells, one with little and one with much fat, and a curve with two stable branches and a switch up and down between them.">
-
-<sub>Drawing: a sketch of two stable states with memory, not a model result.</sub>
+> **Correction, December 2026.** The thesis derives conditions for two stable states of this model. They cannot be met: the model has at most one steady state. The equations and the simulations are not affected. [Read the short proof](docs/ONE_STEADY_STATE.md).
 
 Research code from my PhD project at Heinrich Heine University Düsseldorf, Institute for Quantitative and Theoretical Biology:
 
 > Chilperic Armel Foko Kuate. *Dynamic computational modeling of fatty acid de novo synthesis in the liver and qualitative analysis of fatty acid metabolism*. PhD thesis, Heinrich Heine University Düsseldorf, 2023.
 
-This repository organizes the coarse-grained fatty-acid metabolism model used to study conditions for bi-stability in hepatic fatty-acid metabolism.
+This repository organizes the coarse-grained fatty-acid metabolism model that the thesis used to ask whether liver fat metabolism can have two stable states. The repository keeps its old name so that links go on working.
 
 ## Scientific purpose
 
@@ -111,7 +109,7 @@ The `legacy/` folder is not the public API. It exists to document the research-c
 
 ## Relation to thesis
 
-This repository corresponds to the qualitative-analysis part of the PhD thesis: the coarse-grained open model of fatty-acid metabolism and its bi-stability analysis.
+This repository corresponds to the qualitative-analysis part of the PhD thesis: the coarse-grained open model of fatty-acid metabolism and its steady-state analysis, with the correction above.
 
 ## License and provenance
 
