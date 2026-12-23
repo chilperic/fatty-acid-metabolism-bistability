@@ -1,5 +1,9 @@
 # Fatty acid metabolism bi-stability model
 
+<img src="docs/art/opening.png" width="100%" alt="A switch in liver fat. Two cells, one with little and one with much fat, and a curve with two stable branches and a switch up and down between them.">
+
+<sub>Drawing: a sketch of two stable states with memory, not a model result.</sub>
+
 Research code from my PhD project at Heinrich Heine University Düsseldorf, Institute for Quantitative and Theoretical Biology:
 
 > Chilperic Armel Foko Kuate. *Dynamic computational modeling of fatty acid de novo synthesis in the liver and qualitative analysis of fatty acid metabolism*. PhD thesis, Heinrich Heine University Düsseldorf, 2023.
